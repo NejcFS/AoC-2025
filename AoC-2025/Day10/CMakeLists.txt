@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(Day09 LANGUAGES CXX)
+project(Day10 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(day09 main.cpp)
+add_executable(day10 main.cpp)
